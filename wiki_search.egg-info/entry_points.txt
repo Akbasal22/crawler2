@@ -1,0 +1,2 @@
+[console_scripts]
+wiki-search = wiki_search.cli:main

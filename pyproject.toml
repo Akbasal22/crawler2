@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wiki-search"
+version = "0.1.0"
+description = "Stdlib Wikipedia wiki crawler with local inverted-index search"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+wiki-search = "wiki_search.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["wiki_search*"]

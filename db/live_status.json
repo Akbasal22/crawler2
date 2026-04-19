@@ -1,0 +1,9 @@
+{
+  "running": false,
+  "queue_depth": 10000,
+  "pages_indexed": 57,
+  "active_back_pressure": null,
+  "origin": "https://en.wikipedia.org/wiki/Penguin",
+  "k": 2,
+  "updated_monotonic": 5776.062
+}
